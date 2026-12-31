@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ARTH 4369 Slide ID Challenge</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:16px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1F2A2E;line-height:1.45}
+.sid{max-width:900px;margin:0 auto}h1{font-size:1.5rem;margin:0 0 4px}p{margin:0 0 14px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+a{display:flex;flex-direction:column;gap:4px;height:100%;padding:18px;border-radius:10px;text-decoration:none;border:2px solid transparent}
+a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #1F2A2E;outline-offset:3px}
+.n{font-size:1.3rem;font-weight:700}.c{font-weight:600;margin-top:auto}
+.s1{background:#154734;color:#fff}.s2{background:#FFB81C;color:#1F2A2E}.s3{background:#C5D6C1;color:#1F2A2E}</style></head>
+<body><main class="sid"><h1>ARTH 4369 Slide ID Challenge</h1>
+<p>Greek and Roman Sport and Spectacle. Choose a set to practice with a scored challenge or flashcards.</p>
+<ul>
+<li><a class="s1" href="exam1/"><span class="n">Exam 1</span><span>Bronze Age, Homer, and Olympia</span><span class="c">19 works</span></a></li>
+<li><a class="s2" href="exam2/"><span class="n">Exam 2</span><span>Panhellenic Games</span><span class="c">10 works</span></a></li>
+<li><a class="s3" href="exam3/"><span class="n">Exam 3</span><span>Roman Sport and Spectacle</span><span class="c">24 works</span></a></li>
+</ul></main>
+<script>(function(){var last=0;function send(){var h=document.querySelector('.sid').offsetHeight+32;if(Math.abs(h-last)<4)return;last=h;var m={subject:'lti.frameResize',height:h};window.parent.postMessage(m,'*');window.parent.postMessage(JSON.stringify(m),'*');}
+window.addEventListener('load',send);window.addEventListener('resize',send);if(window.ResizeObserver)new ResizeObserver(send).observe(document.querySelector('.sid'));})();</script>
+</body></html>
